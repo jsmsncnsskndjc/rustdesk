@@ -13,6 +13,8 @@ jobs:
   run-flutter-tag-build:
     uses: ./.github/workflows/flutter-build.yml
     secrets: inherit
+    permissions:
+      contents: write
     with:
       upload-artifact: true
       upload-tag: ${{ github.ref_name }}
